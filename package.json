@@ -26,7 +26,7 @@
     "@vizejs/vite-plugin": "^0.671.0",
     "patch-package": "^8.0.1",
     "typescript": "^7.1.0-beta",
-    "vite": "^8.3.2",
+    "vite": "^8.4.5",
     "vitest": "^5.0.3",
     "vize": "^0.671.0",
     "wrangler": "^4.147.0"
